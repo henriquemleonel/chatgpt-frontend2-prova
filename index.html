@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page">
+    <div class="sidebar">
+        <div class="sidebar-left">
+            <button id="sidebar-toggle" class="btn sidebar-toggle">
+                <i id="sidebar-toogle-icon" class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div id="sidebar-content" class="sidebar-content">
+            <div class="conversation-list">
+                <div class="conversation-list-header">
+                    <p class="conversation-title">
+                        Ultimas Consultas
+                    </p>
+                    <p id="conversation-status" class="conversation-subtitle">
+                        Sem Conversas
+                    </p>
+                </div>
+                <div class="chat-list" id="chat-list">
+                </div>
+            </div>
+            <button id="new-chat" class="btn new-conversation-btn">
+                Start New Conversation
+            </button>
+        </div>
+    </div>
+    <div class="chat-container light-mode">
+        <div class="chat-content">
+            <div class="chat-header">
+                <div class="logo-container">
+                    <h1>Chat&nbsp;
+                        <i class="fa fa-robot"></i>
+                    </h1>
+                </div>
+                <div class="mode-toggle">
+                    <label class="switch">
+                        <input type="checkbox" id="mode-toggle-checkbox">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+            </div>
+            <div class="chat-box" id="chat-box"></div>
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Type your message...">
+                <button id="send-button" class="btn send-button">
+                    <span>Consulta</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
